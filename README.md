@@ -1,6 +1,4 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
+
 # SessionGuard
 
 **SessionGuard** is a privacy-first Chrome Manifest V3 browser security extension designed to protect users against malicious links, phishing websites, fake authentication portals, suspicious redirects, insecure session-cookie configurations, and observable session-theft script indicators.
