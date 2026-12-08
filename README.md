@@ -66,7 +66,7 @@ docker run --rm -p 3000:3000 bkimminich/juice-shop
 
 ## SessionGuard -- Extention
 
-![SessionGuard Extention](docs/images/Screenshot 2026-12-08 102806.png)
+![SessionGuard Extention](docs/images/Extention.png)
 
 ## SessionGuard -- Dashboard
 
