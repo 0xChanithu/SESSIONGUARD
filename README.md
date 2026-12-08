@@ -60,6 +60,24 @@ docker run --rm -p 3000:3000 bkimminich/juice-shop
 - [Security Testing Report (10 Scenarios)](docs/TESTING_REPORT.md)
 =======
 
+## SessionGuard -- Poppup
+
+![SessionGuard Poppup](docs/images/sessionguard-popup.png)
+
+## SessionGuard -- Extention
+
+![SessionGuard Extention](docs/images/Screenshot 2026-12-08 102806.png)
+
 ## SessionGuard -- Dashboard
 
 ![SessionGuard Dashboard](docs/images/sessionguard-dashboard.png)
+
+## SessionGuard -- Warning
+
+![SessionGuard Warning](docs/images/sessionguard-warning.png)
+
+## SessionGuard -- Website-Report
+
+![SessionGuard Website-Report](docs/images/sessionguard-website-report.png)
+
+
