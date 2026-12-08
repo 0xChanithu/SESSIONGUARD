@@ -59,14 +59,3 @@ docker run --rm -p 3000:3000 bkimminich/juice-shop
 - [Security Model, Permissions & Known Limitations](docs/SECURITY_MODEL.md)
 - [Security Testing Report (10 Scenarios)](docs/TESTING_REPORT.md)
 =======
-# SESSIONGUARD
-SessionGuard is a privacy-first Chrome security extension that detects and blocks phishing, malicious redirects, credential theft, and potential session hijacking in real time. Built with TypeScript, React, and Manifest V3, featuring local-first processing and advanced threat monitoring.
->>>>>>> 7e19182aaf89127d3c78517d87e9219bae040e75
-=======
-# SESSIONGUARD
-SessionGuard is a privacy-first Chrome security extension that detects and blocks phishing, malicious redirects, credential theft, and potential session hijacking in real time. Built with TypeScript, React, and Manifest V3, featuring local-first processing and advanced threat monitoring.
->>>>>>> 7e19182aaf89127d3c78517d87e9219bae040e75
-=======
-# SESSIONGUARD
-SessionGuard is a privacy-first Chrome security extension that detects and blocks phishing, malicious redirects, credential theft, and potential session hijacking in real time. Built with TypeScript, React, and Manifest V3, featuring local-first processing and advanced threat monitoring.
->>>>>>> 7e19182aaf89127d3c78517d87e9219bae040e75
