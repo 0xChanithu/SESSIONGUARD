@@ -59,3 +59,7 @@ docker run --rm -p 3000:3000 bkimminich/juice-shop
 - [Security Model, Permissions & Known Limitations](docs/SECURITY_MODEL.md)
 - [Security Testing Report (10 Scenarios)](docs/TESTING_REPORT.md)
 =======
+
+## SessionGuard -- Dashboard
+
+![SessionGuard Dashboard](docs/images/sessionguard-dashboard.png)
