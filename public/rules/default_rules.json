@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1001,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/warning.html?reason=blocked_static_rule&category=malicious_domain&source=dnr"
+      }
+    },
+    "condition": {
+      "urlFilter": "||malicious-test.example^",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 1002,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/warning.html?reason=blocked_static_rule&category=phishing&source=dnr&domain=instagrarn-login.example"
+      }
+    },
+    "condition": {
+      "urlFilter": "||instagrarn-login.example^",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 1003,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/warning.html?reason=blocked_static_rule&category=phishing&source=dnr&domain=discord-gift.example"
+      }
+    },
+    "condition": {
+      "urlFilter": "||discord-gift.example^",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 1004,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/warning.html?reason=blocked_static_rule&category=phishing&source=dnr&domain=google-security.example"
+      }
+    },
+    "condition": {
+      "urlFilter": "||google-security.example^",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 1005,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/warning.html?reason=blocked_static_rule&category=malicious_domain&source=dnr&domain=phishing-test.invalid"
+      }
+    },
+    "condition": {
+      "urlFilter": "||phishing-test.invalid^",
+      "resourceTypes": ["main_frame"]
+    }
+  }
+]
