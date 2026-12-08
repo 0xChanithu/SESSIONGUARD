@@ -1,5 +1,6 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 # SessionGuard
 
 **SessionGuard** is a privacy-first Chrome Manifest V3 browser security extension designed to protect users against malicious links, phishing websites, fake authentication portals, suspicious redirects, insecure session-cookie configurations, and observable session-theft script indicators.
@@ -59,6 +60,10 @@ docker run --rm -p 3000:3000 bkimminich/juice-shop
 - [Architecture Documentation](docs/ARCHITECTURE.md)
 - [Security Model, Permissions & Known Limitations](docs/SECURITY_MODEL.md)
 - [Security Testing Report (10 Scenarios)](docs/TESTING_REPORT.md)
+=======
+# SESSIONGUARD
+SessionGuard is a privacy-first Chrome security extension that detects and blocks phishing, malicious redirects, credential theft, and potential session hijacking in real time. Built with TypeScript, React, and Manifest V3, featuring local-first processing and advanced threat monitoring.
+>>>>>>> 7e19182aaf89127d3c78517d87e9219bae040e75
 =======
 # SESSIONGUARD
 SessionGuard is a privacy-first Chrome security extension that detects and blocks phishing, malicious redirects, credential theft, and potential session hijacking in real time. Built with TypeScript, React, and Manifest V3, featuring local-first processing and advanced threat monitoring.
